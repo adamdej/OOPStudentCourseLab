@@ -12,8 +12,15 @@
 
     public void Enrol(Course course)
     {
-        EnrolledCourses.Add(course);
-        Console.WriteLine($"{Name} has enrolled on {course.CourseName}");
+        if (EnrolledCourses.Any(c => c.CourseId == course.CourseId))
+        {
+            Console.WriteLine($"{Name} is already enrolled in {course.CourseName}.");
+        }
+        else
+        {
+            EnrolledCourses.Add(course);
+            Console.WriteLine($"{Name} has enrolled in {course.CourseName}.");
+        }
     }
 
     public override void DisplayDetails()

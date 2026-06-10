@@ -35,7 +35,7 @@
         );
 
         student.Enrol(course1);
-        student.Enrol(course2);
+        student.Enrol(course1);
 
         Console.WriteLine();
         student.DisplayDetails();
