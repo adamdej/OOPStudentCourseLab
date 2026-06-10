@@ -16,14 +16,16 @@
             101,
             "Object-Oriented Programming with C#",
             instructor,
-            6
+            6,
+            "Beginner"
         );
 
         Course course2 = new Course(
             102,
             "Introduction to Test Automation",
             instructor,
-            6
+            8,
+            "Intermediate"
         );
 
         Student student = new Student(
