@@ -53,19 +53,19 @@
         {
             Console.WriteLine();
             people[i].DisplayDetails();
-        };
+        }
 
         student.Enrol(course1);
         student.Enrol(course2);
 
-        Console.WriteLine();
-        student.DisplayDetails();
+        //Console.WriteLine();
+        //student.DisplayDetails();
 
-        Console.WriteLine();
-        course1.DisplayCourseDetails();
+        //Console.WriteLine();
+        //course1.DisplayCourseDetails();
 
-        Console.WriteLine();
-        instructor.DisplayDetails();
+        //Console.WriteLine();
+        //instructor.DisplayDetails();
 
         Console.ReadLine();
     }
