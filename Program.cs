@@ -33,9 +33,30 @@
             "Michael Brown",
             "michael.brown@example.com"
         );
+        
+        FullTimeStudent fulltimestudent = new FullTimeStudent(
+            1002,
+            "Emily Davis",
+            "emily.davis@example.com"
+        );
+
+        PartTimeStudent parttimestudent = new PartTimeStudent(
+            1003,
+            "David Wilson",
+            "david.wilson@example.com",
+            20
+        );
+
+       List<Person> people = new List<Person> { instructor, student, fulltimestudent, parttimestudent };
+
+        for (int i = 0; i < people.Count; i++)
+        {
+            Console.WriteLine();
+            people[i].DisplayDetails();
+        };
 
         student.Enrol(course1);
-        student.Enrol(course1);
+        student.Enrol(course2);
 
         Console.WriteLine();
         student.DisplayDetails();
